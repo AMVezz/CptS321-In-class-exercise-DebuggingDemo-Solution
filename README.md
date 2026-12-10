@@ -79,3 +79,14 @@ and all three tests pass:
 | `CalculateAverage_ReturnsWholeNumberAverage` | 80, 100 | 90 |
 
 Requires the .NET 10 SDK.
+
+## Lecture demo: CartDebugDemo
+
+`CartDebugDemo/` is the shopping-cart program used in the lecture slides (delta debugging and the Visual Studio and Rider walkthroughs). It keeps its bug on purpose: `CalculateLineTotal` returns `unitPrice` and ignores `quantity`, so carts with more than one of an item come out low.
+
+```
+cd CartDebugDemo
+dotnet run
+```
+
+To follow the IDE slides, open `CartDebugDemo.sln`, set a breakpoint on line 14 (`RunExample("Reduced cart", ...)`), start debugging, and step into `CalculateLineTotal`.
